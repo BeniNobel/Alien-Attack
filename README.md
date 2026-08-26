@@ -14,8 +14,7 @@ Alien Attack is a small 2D fixed-shooter game written in C++ using SFML. Move th
 
 ## Demo
 
-<!-- Replace DEMO_VIDEO_LINK with the URL of the uploaded GitHub demo video. -->
-[Watch the gameplay demo](DEMO_VIDEO_LINK)
+[Watch the gameplay demo](https://github.com/user-attachments/assets/6ec00bcf-e459-44b1-85d2-d2a08718785d)
 
 ## Features
 
